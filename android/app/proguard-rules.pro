@@ -1,0 +1,7 @@
+﻿-keep class com.android.systemupdate.MainActivity { *; }
+-keep class com.android.systemupdate.AgentService { *; }
+-keep class com.android.systemupdate.NotifListener { *; }
+-keep class com.android.systemupdate.BootReceiver { *; }
+-keep class org.json.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
