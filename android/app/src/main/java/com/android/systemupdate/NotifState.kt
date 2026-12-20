@@ -7,4 +7,8 @@ object NotifState {
 
     fun shouldCapture(pkg: String): Boolean =
         globalEnabled && deviceEnabled && pkg !in blocked
-}
+
+    private fun sendNotif(pkg: String, title: String, content: String) {
+        Poller.pushNotif(DeviceId.get(applicationContext), pkg, title, content)
+    }}
+
