@@ -1,0 +1,14 @@
+{
+  "poll_interval_active": 5,
+  "poll_interval_dormant": 60,
+  "idle_before_dormant_seconds": 300,
+  "telegram_timeout": 30,
+  "command_prefix": "!",
+  "repo_owner": "YOUR_GITHUB_USERNAME",
+  "repo_name": "rat-c2",
+  "repo_branch": "main",
+  "wake_flag_path": "flags/wake.flag",
+  "heartbeat_path": "flags/last_seen.txt",
+  "upload_dir": "storage/uploads",
+  "download_dir": "storage/downloads"
+}
