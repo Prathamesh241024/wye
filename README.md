@@ -1,5 +1,3 @@
-[Django]
-
 wye — Android RAT & C2 Framework
 
 Telegram-controlled Android RAT with GitHub-backed C2, notification capture, and remote device control.
